@@ -17,6 +17,13 @@ Interactive PowerShell scripts that build, validate, and export **VMware Cloud F
 >
 > The SDDC Manager UI also offers **NFS**, **VMFS on FC** and **vVol** on its Storage page. None of those have a code path here — they are not partially supported or untested, they are absent. NFS and VMFS on FC are planned ([#18](https://github.com/pauldiee/VCFJsonSpecCreators/issues/18)); vVol is deliberately out of scope, as Broadcom is deprecating it.
 
+## Step-by-step guide
+
+The VCF 9 deployment guide on vcf-planning.hollebollevsan.nl shows when a JSON spec beats the wizard, and which IDs to look up first:
+
+- [Workload Domain Creation, building the JSON by hand](https://vcf-planning.hollebollevsan.nl/docs/23-workload-domain-creation/#building-the-json-by-hand): the host IDs, the cluster image ID and the license key the spec needs.
+- [Stretch Execution, building the JSON by hand](https://vcf-planning.hollebollevsan.nl/docs/22-stretch-execution/#building-the-json-by-hand): the lookups for a stretch spec.
+
 ## Workflow
 
 These scripts are the second step in a two-repo VCF deployment workflow:

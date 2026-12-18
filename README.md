@@ -285,3 +285,7 @@ See [`Examples/README.md`](Examples/README.md) for field-by-field notes on each 
 ## Author
 
 Paul van Dieen — [hollebollevsan.nl](https://www.hollebollevsan.nl)
+
+## License
+
+MIT, see [LICENSE](LICENSE). Copyright (c) 2026 Paul van Dieen.
